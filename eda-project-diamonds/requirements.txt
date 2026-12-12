@@ -1,9 +1,0 @@
-pandas
-numpy
-matplotlib
-seaborn
-scipy
-scikit-learn
-notebook
-nbconvert
-ipykernel
